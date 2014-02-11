@@ -18,5 +18,7 @@ För varje ny händelse avseende medlemsskap bör en ny association till en post
 * 2013-04-01 – 2013-12-20, sektion=Trumpet, post=Trumpet, prov=Nej
 * 2013-12-20 – , sektion=, post=Gamling, prov=Nej
 
+Det bör bara finnas en post för gamling, inte en för varje sektion. Varför inte? Det är onödigt eftersom personens före detta sektion/er finns lagrade och eftersom det händer att folk byter sektioner till höger och vänster.
+
 # Rättigheter och autentisering
 Blåsbasen har ett eget backend till Djangos autentisering. Detta backend (om)definierar några metoder som kontrollerar rättigheter utifrån vilka sektioner och poster som en person tillhör.
