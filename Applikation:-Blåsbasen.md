@@ -10,7 +10,7 @@ En person kan tilldelas noll eller flera _poster_. För varje sådan association
 
 En post (datatyp `Post`) kan till exempel symbolisera ett medlemskap eller ett uppdrag och den lagrar vilka rättigheter en aktuell association till posten ska ge. Posten kan tillhöra en _sektion_.
 
-En sektion (datatyp `Section`) lagrar vilka rättigheter ett medlemskap på _någon av_ sektionens poster ska ge.
+En sektion (datatyp `Section`) lagrar (utöver namn och ev. beskrivning) vilka rättigheter ett medlemskap på _någon av_ sektionens poster ska ge.
 
 # Rättigheter och autentisering
 Blåsbasen har ett eget backend till Djangos autentisering. Detta backend (om)definierar några metoder som kontrollerar rättigheter utifrån vilka sektioner och poster som en person tillhör.
