@@ -3,9 +3,14 @@ Det är här det händer. I stort sett hela systemets funktionalitet finns i ell
 # Personer och användarkonton
 Personer (dvs. människor) lagras med modellen `Person`. Där finns fält för namn, LiU-id, adressuppgifter, e-post och annat trivialt. De människor som ska kunna logga in och eventuellt göra saker i systemet tilldelas dessutom ett (1) användarkonto med modellen `User`. Ett användarkonto _måste_ kopplas till en (1) person och den enda uppgift denna datatyp har är att lagra användarnamn, lösenord, till vilken person kontot hör och sedan sköta autentisering utifrån detta.
 
-I stort sett allt som på något sätt ska ha något med en människa att göra är kopplat och ska kopplas till `Person` eftersom vi vill lagra information om _människor_.
+I stort sett allt som på något sätt ska ha något med en människa att göra är kopplat och ska kopplas till `Person` eftersom vi nästan jämt vill lagra information om _människor_.
 
-# Sektioner, sektionsposter och uppdrag
+# Sektioner, poster och uppdrag
+En person kan tilldelas noll eller flera _poster_. För varje sådan association (datatyp `Assignment`) kan man lagra startdatum, slutdatum och om det handlar om provmedlemskap.
 
-#Rättigheter och autentisering
-Blåsbasen har ett eget backend till Djangos autentisering. Detta backend (om)definierar några metoder som kontrollerar rättigheter utifrån vilka sektioner och sektionsposter som en person tillhör.
+En post (datatyp `Post`) kan till exempel symbolisera ett medlemskap eller ett uppdrag och den lagrar vilka rättigheter en aktuell association till posten ska ge. Posten kan tillhöra en _sektion_.
+
+En sektion (datatyp `Section`) lagrar vilka rättigheter ett medlemskap på _någon av_ sektionens poster ska ge.
+
+# Rättigheter och autentisering
+Blåsbasen har ett eget backend till Djangos autentisering. Detta backend (om)definierar några metoder som kontrollerar rättigheter utifrån vilka sektioner och poster som en person tillhör.
