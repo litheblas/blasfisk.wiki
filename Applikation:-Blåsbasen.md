@@ -12,5 +12,11 @@ En post (datatyp `Post`) kan till exempel symbolisera ett medlemskap eller ett u
 
 En sektion (datatyp `Section`) lagrar (utöver namn och ev. beskrivning) vilka rättigheter ett medlemskap på _någon av_ sektionens poster ska ge.
 
+## Hur ska informationen anges och lagras?
+För varje ny händelse avseende medlemsskap bör en ny association till en post skapas. En person som antas på prov, blir fullvärdig medlem och sedan blir gamling bör till exempel alltså ha en uppsättning poster som ser ut ungefär så här:
+* 2013-02-12 – 2013-04-01, sektion=Trumpet, post=Trumpet, prov=Ja
+* 2013-04-01 – 2013-12-20, sektion=Trumpet, post=Trumpet, prov=Nej
+* 2013-12-20 – , sektion=, post=Gamling, prov=Nej
+
 # Rättigheter och autentisering
 Blåsbasen har ett eget backend till Djangos autentisering. Detta backend (om)definierar några metoder som kontrollerar rättigheter utifrån vilka sektioner och poster som en person tillhör.
