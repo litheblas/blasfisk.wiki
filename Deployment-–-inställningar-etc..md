@@ -1,8 +1,6 @@
-# Installerade apt-paket:
-* python-pip
-* python-virtualenv
-* nginx
-* supervisor
+# Förberedelser
+Installera nödvändiga paket:
+`apt-get install python-pip python-virtualenv nginx supervisor`
 
-# Kommandon att köra för att sätta upp miljön
+Sätt upp den virtuella miljön:
 `sudo virtualenv --no-site-packages /opt/litheblas`
