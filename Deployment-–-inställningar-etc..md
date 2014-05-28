@@ -1,17 +1,16 @@
 # Förberedelser
 Installera nödvändiga paket:
-`apt-get install python-pip python-virtualenv nginx supervisor`
+`apt-get install git python-pip python-virtualenv nginx supervisor libpq-dev python-dev postgresql postgresql-contrib`
 
 Sätt upp den virtuella miljön
-`sudo virtualenv --no-site-packages /opt/litheblas`
-`sudo chown -R root:sudo /opt/litheblas`
-`sudo chmod -R g+w /opt/litheblas`
+`sudo virtualenv /opt/litheblas.org/`
+`sudo chown -R root:sudo /opt/litheblas.org/`
+`sudo chmod -R g+w /opt/litheblas.org/`
 
 Aktivera miljön
-`source /opt/litheblas/bin/activate`
+`source /opt/litheblas.org/bin/activate`
 
-Installera django mm.
-`pip install django-cms`
+mkdir /opt/litheblas.org/litheblas/
 
 # Klona koden från GitHub
 
