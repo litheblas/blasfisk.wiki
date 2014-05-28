@@ -1,4 +1,4 @@
-# Förberedelser
+# Installation
 ## Installera nödvändiga paket
 `apt-get install git python-pip python-virtualenv nginx supervisor libpq-dev python-dev postgresql postgresql-contrib`
 
@@ -18,14 +18,13 @@
 
 `git init`
 
-# Uppdatera från GitHub
+# Underhåll
+## Uppdatera från GitHub
 `source /opt/litheblas.org/bin/activate`
 
 `cd /opt/litheblas.org/litheblas/`
 
 `git pull git://github.com/Litheblas/litheblas master`
 
+`pip install --upgrade -r requirements.txt`
 
-
-Lämna den virtuella miljön
-`deactivate`
