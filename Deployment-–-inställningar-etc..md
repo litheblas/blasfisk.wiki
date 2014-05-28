@@ -18,6 +18,18 @@
 
 `git init`
 
+## Sätt upp PostgreSQL
+sudo su – postgres
+createdb litheblas
+createuser –P
+Namn: litheblas
+Lösenord: *för hemligt för github*
+Frågor: Nej, nej, nej
+
+psql
+GRANT ALL PRIVILEGES ON DATABASE litheblas TO litheblas;
+Tryck Ctrl+D
+
 # Underhåll
 ## Uppdatera från GitHub
 `source /opt/litheblas.org/bin/activate`
