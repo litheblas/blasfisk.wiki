@@ -19,16 +19,25 @@
 `git init`
 
 ## Sätt upp PostgreSQL
-sudo su – postgres
-createdb litheblas
-createuser –P
+`sudo su – postgres`
+
+`createdb litheblas`
+
+`createuser –P`
+
 Namn: litheblas
+
 Lösenord: *för hemligt för github*
+
 Frågor: Nej, nej, nej
 
-psql
-GRANT ALL PRIVILEGES ON DATABASE litheblas TO litheblas;
+`psql`
+
+`GRANT ALL PRIVILEGES ON DATABASE litheblas TO litheblas;`
+
 Tryck Ctrl+D
+
+`exit`
 
 # Underhåll
 ## Uppdatera från GitHub
