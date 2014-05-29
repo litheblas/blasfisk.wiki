@@ -25,22 +25,22 @@
 
 `createuser –P`
 
-Namn: litheblas
+Namn: `litheblas`
 
 Lösenord: *för hemligt för github*
 
-Frågor: Nej, nej, nej
+Frågor: `n`, `n`, `n`
 
 `psql`
 
 `GRANT ALL PRIVILEGES ON DATABASE litheblas TO litheblas;`
 
-Tryck Ctrl+D
+Tryck Ctrl+D.
 
 `exit`
 
 # Underhåll
-## Uppdatera från GitHub
+## Uppdatera (eller installera) från GitHub
 `source /opt/litheblas.org/bin/activate`
 
 `cd /opt/litheblas.org/litheblas/`
