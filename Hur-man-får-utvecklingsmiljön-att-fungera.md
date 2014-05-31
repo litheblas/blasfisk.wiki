@@ -12,6 +12,8 @@ Efter att du har klonat hela alltet från git, gå in i första mappen som heter
 `pip install --upgrade -r requirements.txt`
 
 # Synka databasen
+I första mappen som heter litheblas kör du följande:
+
 `./manage.py syncdb`
 
 `./manage.py migrate`
