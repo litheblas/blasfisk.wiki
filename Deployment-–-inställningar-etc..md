@@ -1,6 +1,6 @@
 # Installation
 ## Installera nödvändiga paket
-`apt-get install git python-pip python-virtualenv nginx supervisor libpq-dev python-dev postgresql postgresql-contrib`
+`apt-get install git python-pip python-virtualenv nginx supervisor libpq-dev python-dev postgresql postgresql-contrib libjpeg-dev`
 
 ## Sätt upp den virtuella miljön
 `sudo virtualenv /opt/litheblas.org/`
