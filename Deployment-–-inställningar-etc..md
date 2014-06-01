@@ -22,6 +22,11 @@ Se nedan hur du hämtar koden från Github.
 
 `sudo ln -s /opt/litheblas.org/litheblas/config/supervisor.conf /etc/supervisor/conf.d/gunicorn-litheblas.conf`
 
+## Sätt upp exim4 (mailserver)
+`sudo dpkg-reconfigure exim4-config`
+
+Välj 'internet'-läge. I övrigt verkar standardinställningarna fungera.
+
 ## Sätt upp PostgreSQL
 `sudo su – postgres`
 
