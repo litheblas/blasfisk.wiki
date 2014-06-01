@@ -18,6 +18,10 @@
 
 `git init`
 
+Se nedan hur du hämtar koden från Github.
+
+`sudo ln -s /opt/litheblas.org/litheblas/config/supervisor.conf /etc/supervisor/conf.d/gunicorn-litheblas.conf`
+
 ## Sätt upp PostgreSQL
 `sudo su – postgres`
 
@@ -48,4 +52,3 @@ Tryck Ctrl+D.
 `git pull git://github.com/Litheblas/litheblas master`
 
 `pip install --upgrade -r requirements.txt`
-
