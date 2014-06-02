@@ -57,3 +57,7 @@ Tryck Ctrl+D.
 `git pull git://github.com/Litheblas/litheblas master`
 
 `pip install --upgrade -r requirements.txt`
+
+`./manage.py collectstatic`
+
+`sudo supervisorctl restart gunicorn-litheblas`
