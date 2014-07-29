@@ -28,3 +28,5 @@ i C:\Python27\Lib\distutils.cfg
 19. Knäpp händerna,slut ögonen och be till gudarna
 20. Be lite till
 21. Öppna ögonen
+22. easy_install mysql-python
+
