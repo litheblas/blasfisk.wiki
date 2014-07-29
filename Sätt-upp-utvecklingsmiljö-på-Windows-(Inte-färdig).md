@@ -11,3 +11,6 @@
 7. Lägg in C:\MinGW\bin;C:\MinGW\msys\1.0\bin; och C:\Program Files (x86)\PostgreSQL\9.3\bin i PATH
 8. Installera libz, libjpeg som beskrivet här: http://www.gaia-gis.it/spatialite-2.4.0/mingw_how_to.html (men ta senaste versionen av libz)
 9. Installera pycharm från http://www.jetbrains.com/pycharm/
+10. Installera setuptools från http://pypi.python.org/pypi/setuptools
+11. Hämta hem projektet med githubklienten
+12. easy_install pip (ligger i python27\scripts)
