@@ -10,3 +10,4 @@
 6. Installera mysql connector/c från http://dev.mysql.com/downloads/connector/c/
 7. Lägg in C:\MinGW\bin;C:\MinGW\msys\1.0\bin; och C:\Program Files (x86)\PostgreSQL\9.3\bin i PATH
 8. Installera libz, libjpeg som beskrivet här: http://www.gaia-gis.it/spatialite-2.4.0/mingw_how_to.html (men ta senaste versionen av libz)
+9. Installera pycharm från http://www.jetbrains.com/pycharm/
