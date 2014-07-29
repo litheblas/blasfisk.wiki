@@ -29,4 +29,8 @@ i C:\Python27\Lib\distutils.cfg
 20. Be lite till
 21. Öppna ögonen
 22. easy_install mysql-python
-
+23. Skapa litheblas.secret
+24. python.exe manage.dev.py syncdb
+25. python.exe manage.dev.py migrate
+26. python.exe manage.dev.py createsuperuser
+27. python.exe manage.dev.py runserver
