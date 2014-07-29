@@ -14,3 +14,7 @@
 10. Installera setuptools från http://pypi.python.org/pypi/setuptools
 11. Hämta hem projektet med githubklienten
 12. easy_install pip (ligger i python27\scripts)
+13. pip install virtualenv
+14. Gå till en mapp du vill ha virtualenv och kör virtualenv litheblas
+15. Lägg till [build]
+compiler=mingw32 C:\Python27\Lib\distutils.cfg
