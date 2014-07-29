@@ -6,3 +6,5 @@
 * mingw32-base
 * mingw32-gcc-*
 * mingw32-zlib
+5. Installera postgresql från http://www.enterprisedb.com/products-services-training/pgdownload#windows
+6. Installera mysql från http://dev.mysql.com/downloads/connector/c/
