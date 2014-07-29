@@ -16,5 +16,10 @@
 12. easy_install pip (ligger i python27\scripts)
 13. pip install virtualenv
 14. Gå till en mapp du vill ha virtualenv och kör virtualenv litheblas
-15. Lägg till [build]
-compiler=mingw32 C:\Python27\Lib\distutils.cfg
+15. Lägg till 
+[build]
+compiler=mingw32 
+i C:\Python27\Lib\distutils.cfg
+16. Gå in i basetsd.h C:\MinGW\include och lägg till #ifndef och #endif på INT8, INT16, UINT8, UINT16 t ex: +#ifndef INT8
+ typedef signed char INT8;
++#endif
