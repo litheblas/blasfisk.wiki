@@ -20,19 +20,18 @@
 15. Lägg till <br>
 `[build]`<br>
 `compiler=mingw32` <br>
-i 
-<br>
-`%sökväg-till-virtuell-pythonmiljö%\Lib\distutils\distutils.cfg`
-16. Gå in i basetsd.h C:\MinGW\include och lägg till #ifndef och #endif på INT8, INT16, UINT8, UINT16 t ex: +#ifndef INT8
- typedef signed char INT8;
-+#endif
+i `%sökväg-till-virtuell-pythonmiljö%\Lib\distutils\distutils.cfg`
+16. Öppna `C:\MinGW\include\basetsd.h` och lägg till #ifndef och #endif på INT8, INT16, UINT8, UINT16 t ex: <br>
+`+#ifndef INT8` <br>
+`typedef signed char INT8;` <br>
+`+#endif` <br>
 17. Gå in till virtualenv\scripts och kör activate
 18. Gå in till det nedladdade projektet och kör pip install -Ur requirements.txt
 19. Knäpp händerna,slut ögonen och be till gudarna
 20. Be lite till
 21. Öppna ögonen
 22. easy_install mysql-python
-23. Skapa litheblas.secret
+23. Kopiera `%github-project-root%\litheblas\secret.py_` och till `secret.py`. Öppna och editera.
 24. python.exe manage.dev.py syncdb
 25. python.exe manage.dev.py migrate
 26. python.exe manage.dev.py createsuperuser
