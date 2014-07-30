@@ -4,7 +4,8 @@
 4. Installera mingw32 från http://sourceforge.net/projects/mingw/files/
 * mingw-developer-toolkit
 * mingw32-base
-* mingw32-gcc-*
+* mingw32-gcc (bin, dev och lic)
+* mingw32-gcc-g++ (bin och dev)
 * mingw32-zlib
 5. Installera postgresql från http://www.enterprisedb.com/products-services-training/pgdownload#windows
 6. Installera mysql connector/c från http://dev.mysql.com/downloads/connector/c/
