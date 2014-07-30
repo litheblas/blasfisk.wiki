@@ -34,3 +34,9 @@ i C:\Python27\Lib\distutils.cfg
 25. python.exe manage.dev.py migrate
 26. python.exe manage.dev.py createsuperuser
 27. python.exe manage.dev.py runserver
+
+För synkad databas:
+
+1. Ladda ned plink.exe (på samma ställe som putty)
+2. Sätt upp en ssh-tunnel med plink.exe -L 3307:localhost:3306 user@servernamn (med din ssh-användare och mot skorpan)
+3. python.exe manage.dev.py syncpersons
