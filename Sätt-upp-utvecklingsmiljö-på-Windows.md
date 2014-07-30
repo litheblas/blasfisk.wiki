@@ -20,7 +20,8 @@
 15. Lägg till 
 [build]
 compiler=mingw32 
-i `%sökväg-till-virtuell-pythonmiljö%\Lib\distutils\distutils.cfg`
+i 
+`%sökväg-till-virtuell-pythonmiljö%\Lib\distutils\distutils.cfg`
 16. Gå in i basetsd.h C:\MinGW\include och lägg till #ifndef och #endif på INT8, INT16, UINT8, UINT16 t ex: +#ifndef INT8
  typedef signed char INT8;
 +#endif
