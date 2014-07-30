@@ -2,14 +2,14 @@
 2. Installera git från http://git-scm.com/download/win
 3. Installera githubklienten från https://windows.github.com/
 4. Installera mingw32 från http://sourceforge.net/projects/mingw/files/
-* mingw-developer-toolkit
-* mingw32-base
-* mingw32-gcc (bin, dev och lic)
-* mingw32-gcc-g++ (bin och dev)
-* mingw32-zlib
+* `mingw-developer-toolkit`
+* `mingw32-base`
+* `mingw32-gcc` (bin, dev och lic)
+* `mingw32-gcc-g++` (bin och dev)
+* `mingw32-zlib`
 5. Installera postgresql från http://www.enterprisedb.com/products-services-training/pgdownload#windows
 6. Installera mysql connector/c från http://dev.mysql.com/downloads/connector/c/
-7. Lägg in C:\MinGW\bin;C:\MinGW\msys\1.0\bin; och C:\Program Files (x86)\PostgreSQL\9.3\bin i PATH
+7. Lägg in följande i PATH `C:\MinGW\bin;C:\MinGW\msys\1.0\bin;C:\Program Files (x86)\PostgreSQL\9.3\bin;`
 8. Installera libz, libjpeg som beskrivet här: http://www.gaia-gis.it/spatialite-2.4.0/mingw_how_to.html (men ta senaste versionen av libz)
 9. Installera pycharm från http://www.jetbrains.com/pycharm/
 10. Installera setuptools från http://pypi.python.org/pypi/setuptools
