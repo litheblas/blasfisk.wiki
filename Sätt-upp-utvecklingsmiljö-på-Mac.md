@@ -9,5 +9,5 @@
     * `virtualenv`
 4. Skapa en virtuell Python-miljö med `virtualenv ~/venv/litheblas`
 5. Öppna den virtuella miljön med `. ~/venv/litheblas/bin/activate`
-6. Klona git-repot med GitHub-klienten: https://mac.github.com/
-7. Installera alla dependencies med pip: `pip install -Ur requirements.txt`
+6. Klona git-repot (till godtycklig plats) med GitHub-klienten: https://mac.github.com/
+7. Gå till nämnda godtyckliga plats och installera alla dependencies med `pip install -Ur requirements.txt`.
