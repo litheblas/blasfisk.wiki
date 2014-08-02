@@ -10,11 +10,10 @@
 5. Installera postgresql från http://www.enterprisedb.com/products-services-training/pgdownload#windows
 6. Installera mysql connector/c från http://dev.mysql.com/downloads/connector/c/
 7. Lägg in följande i PATH `C:\MinGW\bin;C:\MinGW\msys\1.0\bin;C:\Program Files (x86)\PostgreSQL\9.3\bin;`
-8. Kompilera zlib
-* Ladda ned zlib 1.2.8 source code (i skrivande stund) från zlib.net
+8. Kompilera zlib. Ladda ned zlib 1.2.8 source code (i skrivande stund) från zlib.net
 * Packa upp zlib
 * Starta msys, typiskt `C:\MinGW\msys\1.0\msys.bat`
-* Gå till mappen med den uppackade koden (i mitt fall ligger den i `c:\temp\django\zlib-1.2.8` så då blir det * `cd /c/temp/django/zlib-1.2.8`
+* Gå till mappen med den uppackade koden (i mitt fall ligger den i `c:\temp\django\zlib-1.2.8` så då blir det `cd /c/temp/django/zlib-1.2.8`
 * `cp win32/Makefile.gcc Makefile.gcc`
 * `make -fMakefile.gcc`
 * `export "INCLUDE_PATH=/usr/local/include"`
@@ -22,15 +21,14 @@
 * `export "BINARY_PATH=/usr/local/bin"`
 * `make install -fMakefile.gcc`
 * `mkdir /usr/local/bin`
-* `cp zlib1.dll /usr/local/bin`
-9. Kompilera libjpeg
-* Ladda ned libjpeg source code from www.ijg.org (OBS: ladda ned unix-versionen)
+* `cp zlib1.dll /usr/local/bin`            
+9. Kompilera libjpeg. Ladda ned libjpeg source code from www.ijg.org (OBS: ladda ned unix-versionen)
 * Packa upp jpegsrc.v9a.tar.gz
 * Starta msys, typiskt `C:\MinGW\msys\1.0\msys.bat`
-* Gå till mappen med den uppackade koden (i mitt fall ligger den i `c:\temp\django\zlib-1.2.8` så då blir det `cd /c/temp/django/jpeg-9a`
-`./configure`
-`make`
-`make install-strip`
+* Gå till mappen med den uppackade koden (i mitt fall ligger den i `c:\temp\django\zlib-1.2.8` så då blir det * `cd /c/temp/django/jpeg-9a`
+* `./configure`
+* `make`
+* `make install-strip`
 10. Installera pycharm från http://www.jetbrains.com/pycharm/
 11. Installera setuptools från http://pypi.python.org/pypi/setuptools
 12. Hämta hem projektet med githubklienten
