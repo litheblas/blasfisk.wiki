@@ -44,11 +44,11 @@ i `%sökväg-till-virtuell-pythonmiljö%\Lib\distutils\distutils.cfg`
 `typedef signed char INT8;` <br>
 `+#endif` <br>
 18. Gå in till virtualenv\scripts och kör activate
-19. Gå in till det nedladdade projektet och kör pip install -Ur requirements.txt
+19. Gå in till det nedladdade projektet och kör `pip install -Ur requirements.txt`
 20. Knäpp händerna,slut ögonen och be till gudarna
 21. Be lite till
 22. Öppna ögonen
-23. easy_install mysql-python
+23. `easy_install mysql-python`
 24. Kopiera `%github-project-root%\litheblas\secret.py_` och till `secret.py`. Öppna och editera.
 25. python.exe manage.dev.py syncdb
 26. python.exe manage.dev.py migrate
