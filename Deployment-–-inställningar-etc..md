@@ -14,7 +14,7 @@
 
 Se nedan hur du uppdaterar koden från Github.
 
-`sudo ln -s /opt/litheblas.org/litheblas/config/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
+`sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
 
 
 ## Sätt upp exim4 (mailserver)
