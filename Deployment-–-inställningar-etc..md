@@ -5,6 +5,17 @@
 ## Virtuell miljö och kataloger
 `sudo virtualenv /opt/venvs/blasfisk/`
 
+För att inte behöva köra `pip` med `sudo`: (väldigt viktigt faktiskt)
+`sudo chown -R root:sudo /opt/venvs/blasfisk/`  
+`sudo chmod -R g+w /opt/venvs/blasfisk/`
+
+`sudo mkdir -p /var/www/blasfisk/static`  
+`sudo mkdir -p /var/www/blasfisk/media`
+
+För att kunna köra `manage.py collectstatic` utan `sudo`:  
+`sudo chown -R root:sudo /var/www/blasfisk/`  
+`sudo chmod -R g+w /var/www/blasfisk/`
+
 Aktivera miljön:  
 `source /opt/venvs/blasfisk/bin/activate`
 
