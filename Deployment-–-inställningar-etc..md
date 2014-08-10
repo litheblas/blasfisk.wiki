@@ -59,6 +59,7 @@ Aktivera virtuella miljön. Se ovan.
 
 ## Supervisor och gunicorn
 `sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`  
+`sudo touch /opt/venvs/blasfisk/log/gunicorn/blasfisk.log`  
 `sudo supervisorctl start gunicorn-blasfisk`
 
 ## nginx
