@@ -5,7 +5,7 @@
 ## Virtuell miljö och kataloger
 `sudo virtualenv /opt/venvs/blasfisk/`
 
-För att inte behöva köra `pip` med `sudo`: (väldigt viktigt faktiskt)
+För att inte behöva köra `pip` med `sudo`: (väldigt viktigt faktiskt)  
 `sudo chown -R root:sudo /opt/venvs/blasfisk/`  
 `sudo chmod -R g+w /opt/venvs/blasfisk/`
 
