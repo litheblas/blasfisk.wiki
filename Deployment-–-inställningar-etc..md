@@ -9,6 +9,10 @@ För att inte behöva köra `pip` med `sudo`: (väldigt viktigt faktiskt)
 `sudo chown -R root:sudo /opt/venvs/blasfisk/`  
 `sudo chmod -R g+w /opt/venvs/blasfisk/`
 
+`sudo mkdir -p /opt/venvs/blasfisk/log/supervisor`
+`sudo mkdir -p /opt/venvs/blasfisk/log/gunicorn`  
+`sudo mkdir -p /opt/venvs/blasfisk/tmp`  
+`sudo chmod -R ga+w /opt/venvs/blasfisk/tmp`  
 `sudo mkdir -p /var/www/blasfisk/static`  
 `sudo mkdir -p /var/www/blasfisk/media`
 
@@ -40,20 +44,26 @@ Frågor: `n`, `n`, `n`
 Tryck Ctrl+D för att komma ut ur SQL-skalet.  
 `exit` för att komma tillbaka till ditt eget skal
 
-## Kataloger
-
-
 ## Blåsfisk
 `cd /opt/blasfisk/blasfisk/settings/`  
 `sudo cp local.py_ local.py`  
 `sudo nano local.py`  
 Ange databaslösenord och SECRET_KEY. De här inställningarna finns inte på GitHub av uppenbara anledningar.
 
+Aktivera virtuella miljön. Se ovan.
 
+`cd /opt/blasfisk/`
+`pip install -Ur requirements.txt`
+`pip install -Ur requirements-production.txt`
+`./manage.py collectstatic`
 
 ## Supervisor och gunicorn
-`sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
+`sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`  
+`sudo supervisorctl start gunicorn-blasfisk`
 
+## nginx
+`sudo ln -s /opt/blasfisk/conf/nginx /etc/nginx/sites-available/litheblas.org`  
+`sudo ln -s /etc/nginx/sites-available/litheblas.org /etc/nginx/sites-enabled/litheblas.org`
 
 # Underhåll
 ## Uppdatera (eller installera) från GitHub
