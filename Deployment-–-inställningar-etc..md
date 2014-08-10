@@ -16,7 +16,7 @@ För att kunna köra `manage.py collectstatic` utan `sudo`:
 `sudo chown -R root:sudo /var/www/blasfisk/`  
 `sudo chmod -R g+w /var/www/blasfisk/`
 
-Aktivera miljön:  
+### Aktivera miljön
 `source /opt/venvs/blasfisk/bin/activate`
 
 ## git
