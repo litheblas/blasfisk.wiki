@@ -14,7 +14,7 @@
 
 Se nedan hur du uppdaterar koden från Github.
 
-`sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
+
 
 
 ## Sätt upp exim4 (mailserver)
@@ -42,6 +42,18 @@ Frågor: `n`, `n`, `n`
 Tryck Ctrl+D för att komma ut ur SQL-skalet.
 
 `exit`
+
+## Konfigurera Blåsfisk
+`cd /opt/blasfisk/blasfisk/settings/`
+
+`sudo cp local.py_ local.py`
+
+`sudo nano local.py`: Ange databaslösenord och SECRET_KEY. De här inställningarna finns inte på GitHub av uppenbara anledningar.
+
+
+
+## Konfigurera supervisor och gunicorn
+`sudo ln -s /opt/blasfisk/conf/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
 
 # Underhåll
 ## Uppdatera (eller installera) från GitHub
