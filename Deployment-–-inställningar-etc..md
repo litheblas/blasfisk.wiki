@@ -3,24 +3,19 @@
 `apt-get install git python-pip python-virtualenv nginx supervisor libpq-dev python-dev postgresql postgresql-contrib libjpeg-dev`
 
 ## Sätt upp den virtuella miljön
-`sudo virtualenv /opt/litheblas.org/`
-
-`sudo chown -R root:sudo /opt/litheblas.org/`
-
-`sudo chmod -R g+w /opt/litheblas.org/`
+`sudo virtualenv /opt/venvs/blasfisk/`
 
 ## Aktivera miljön och sätt upp git
-`source /opt/litheblas.org/bin/activate`
+`source /opt/venvs/blasfisk/bin/activate`
 
-`mkdir /opt/litheblas.org/litheblas/`
+`cd /opt`
 
-`cd /opt/litheblas.org/litheblas/`
+`sudo git clone git@github.com:LiTHeBlas/blasfisk.git`
 
-`git init`
+Se nedan hur du uppdaterar koden från Github.
 
-Se nedan hur du hämtar koden från Github.
+`sudo ln -s /opt/litheblas.org/litheblas/config/supervisor.conf /etc/supervisor/conf.d/gunicorn-blasfisk.conf`
 
-`sudo ln -s /opt/litheblas.org/litheblas/config/supervisor.conf /etc/supervisor/conf.d/gunicorn-litheblas.conf`
 
 ## Sätt upp exim4 (mailserver)
 `sudo dpkg-reconfigure exim4-config`
@@ -30,11 +25,11 @@ Välj 'internet'-läge. I övrigt verkar standardinställningarna fungera.
 ## Sätt upp PostgreSQL
 `sudo su – postgres`
 
-`createdb litheblas`
+`createdb blasfisk`
 
 `createuser –P`
 
-Namn: `litheblas`
+Namn: `blasfisk`
 
 Lösenord: *för hemligt för github*
 
@@ -42,22 +37,23 @@ Frågor: `n`, `n`, `n`
 
 `psql`
 
-`GRANT ALL PRIVILEGES ON DATABASE litheblas TO litheblas;`
+`GRANT ALL PRIVILEGES ON DATABASE blasfisk TO blasfisk;`
 
-Tryck Ctrl+D.
+Tryck Ctrl+D för att komma ut ur SQL-skalet.
 
 `exit`
 
 # Underhåll
 ## Uppdatera (eller installera) från GitHub
-`source /opt/litheblas.org/bin/activate`
 
-`cd /opt/litheblas.org/litheblas/`
+`cd /opt/blasfisk`
 
-`git pull git://github.com/Litheblas/litheblas master`
+`git pull`
 
-`pip install --upgrade -r requirements.txt`
+`source /opt/venvs/blasfisk/bin/activate`
+
+`pip install -Ur requirements.txt`
 
 `./manage.py collectstatic`
 
-`sudo supervisorctl restart gunicorn-litheblas`
+`sudo supervisorctl restart gunicorn-blasfisk`
