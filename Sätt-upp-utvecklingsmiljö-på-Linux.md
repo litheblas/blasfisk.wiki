@@ -7,7 +7,7 @@
 Jag förespråkar att man kör hela applikationen i en virtuell Python-miljö. Finns massor med guider hur man gör: https://www.google.se/#q=python+virtualenv&qscrl=1
 
 # Installera nödvändiga Python-paket
-Efter att du har klonat hela alltet från git, gå in i första mappen som heter litheblas och kör följande:
+Efter att du har klonat hela alltet från git, gå in i första mappen som heter blasfisk (va fan Olle!?) och kör följande:
 
 `pip install --upgrade -r requirements.txt`
 
