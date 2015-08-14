@@ -1,5 +1,5 @@
 # Förutsättningar
-* Python
+* Python (i debian behövs både paketet python och python-dev för att django ska installeras med pip)
 * pip
 * För denna guide: Debian/Ubuntu eller annan *nix
 * Godtyckligt gränssnitt för Git
